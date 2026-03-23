@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d33131",
+                        "accent-gold": "#d4af37",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#201212",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<title>Danh sách món Tết</title>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full max-w-md mx-auto flex-col bg-background-light dark:bg-background-dark shadow-xl overflow-x-hidden">
+<!-- Header -->
+<header class="sticky top-0 z-20 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm border-b border-primary/10">
+<div class="flex items-center p-4 justify-between">
+<div class="flex size-10 shrink-0 items-center justify-center text-primary cursor-pointer hover:bg-primary/10 rounded-full transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h1 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight tracking-tight flex-1 text-center">Danh sách món Tết</h1>
+<div class="flex w-10 items-center justify-end">
+<button class="flex size-10 items-center justify-center rounded-full text-primary hover:bg-primary/10 transition-colors">
+<span class="material-symbols-outlined">search</span>
+</button>
+</div>
+</div>
+<!-- Filter Tabs -->
+<div class="overflow-x-auto no-scrollbar">
+<div class="flex px-4 gap-2 pb-2">
+<a class="flex flex-col items-center justify-center border-b-2 border-primary text-primary px-4 py-2 shrink-0" href="#">
+<span class="text-sm font-bold">Tất cả</span>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-slate-500 dark:text-slate-400 px-4 py-2 shrink-0 hover:text-primary transition-colors" href="#">
+<span class="text-sm font-bold">Món chính</span>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-slate-500 dark:text-slate-400 px-4 py-2 shrink-0 hover:text-primary transition-colors" href="#">
+<span class="text-sm font-bold">Món canh</span>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-slate-500 dark:text-slate-400 px-4 py-2 shrink-0 hover:text-primary transition-colors" href="#">
+<span class="text-sm font-bold">Khai vị</span>
+</a>
+<a class="flex flex-col items-center justify-center border-b-2 border-transparent text-slate-500 dark:text-slate-400 px-4 py-2 shrink-0 hover:text-primary transition-colors" href="#">
+<span class="text-sm font-bold">Tráng miệng</span>
+</a>
+</div>
+</div>
+</header>
+<!-- List Content -->
+<main class="flex-1 overflow-y-auto p-4 space-y-4">
+<!-- Card 1: Bánh chưng -->
+<div class="flex flex-col gap-0 overflow-hidden rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-primary/5">
+<div class="w-full aspect-[16/9] bg-center bg-no-repeat bg-cover relative" data-alt="Traditional Vietnamese square sticky rice cake Banh Chung" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAU6yzJW-eCBquE_JjaYv6x3c0Z0qkiFd9bPBmvf_IYfZSJtkoJpCtIu6n36NncFqdYOUrTcYR0ByJutgeDSzgQh6ESUuRH0-M81Vzpu7j9gXPyRJNHAGxfdnRb7cWPcrkM2YtyFdr9vQGNtq4ndqfM1uuEal23ur-rEvdNPq4fTOnpV6vrKYmiu-_xlFgt38FBNL7tUB5K6POumtLAd7JQaKTRlTvtX8cD1u0D2aSr0n5IgbfF7XKYkhZXJ-1JI504k9sWohsnEViE");'>
+<div class="absolute top-2 right-2">
+<button class="size-8 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary/70 mb-1 block">Món chính</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Bánh chưng</h3>
+</div>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-snug">Món bánh truyền thống làm từ gạo nếp, đỗ xanh và thịt lợn gói lá dong.</p>
+<button class="mt-1 px-3 py-1.5 bg-primary/10 text-primary text-xs font-bold rounded-full w-fit hover:bg-primary/20 transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">inventory_2</span>
+<span>Nguyên liệu</span>
+</button></div>
+</div>
+<!-- Card 2: Thịt kho tàu -->
+<div class="flex flex-col gap-0 overflow-hidden rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-primary/5">
+<div class="w-full aspect-[16/9] bg-center bg-no-repeat bg-cover relative" data-alt="Caramelized pork with eggs in a bowl" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCQwgKkCJKOSVNlGRcsV39xWA9ni6jzPFlHJHGdfe55ai0orGyAQzFoARnkWNiQkmI0sdkt7PsqHJ7UEC-Pb89aCCHgiBzcuunuaen0XZYgV1dduFFWviV1EIu9Nz_Em63u5Us4EEHCvDu_4-BaGZc2uscSYUguc1_M8Fhqfpc2YyG7wU4yHcmzGpIh2E8358e1r0RDETaB0GLLep2ldGQ90qtN6TlPzk9_1fSr2QBZvBQbGe-gWdEU13A7KQRzy94iWsztwIr19fpA");'>
+<div class="absolute top-2 right-2">
+<button class="size-8 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary/70 mb-1 block">Món chính</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Thịt kho tàu</h3>
+</div>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-snug">Thịt heo kho nước dừa với trứng vịt đậm đà hương vị miền Nam.</p>
+<button class="mt-1 px-3 py-1.5 bg-primary/10 text-primary text-xs font-bold rounded-full w-fit hover:bg-primary/20 transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">inventory_2</span>
+<span>Nguyên liệu</span>
+</button></div>
+</div>
+<!-- Card 3: Nem rán -->
+<div class="flex flex-col gap-0 overflow-hidden rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-primary/5">
+<div class="w-full aspect-[16/9] bg-center bg-no-repeat bg-cover relative" data-alt="Fried Vietnamese spring rolls Nem Ran" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDbGpOb55gPylczBlFepLtRAo1RCvJ9RsS2HQeM8atN8q-Bx1Cx6cluGZ5nSUWMtF381ZmX5t5yTQEpOf9QFa1URWFm2HhK3vPQyFhlzuuv49Ukuf-DwoPIT69L8EGLYgmudmaUV-JR27p40r6fqFyBcaw4huSSj31J_cMmfdbR8GVjp4ouAoake3htWcZSSkaFOH2vegZ3Yof_cI3aUAyHB0TNSdS2cYn5-RuAxN-qvSiOf-0X33FSUvDzv6JP2zFthUjZx_M5zqH7");'>
+<div class="absolute top-2 right-2">
+<button class="size-8 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary/70 mb-1 block">Khai vị</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Nem rán</h3>
+</div>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-snug">Chả giò chiên giòn rụm với nhân thịt, miến, mộc nhĩ và rau củ.</p>
+<button class="mt-1 px-3 py-1.5 bg-primary/10 text-primary text-xs font-bold rounded-full w-fit hover:bg-primary/20 transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">inventory_2</span>
+<span>Nguyên liệu</span>
+</button></div>
+</div>
+<!-- Card 4: Canh măng -->
+<div class="flex flex-col gap-0 overflow-hidden rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-primary/5">
+<div class="w-full aspect-[16/9] bg-center bg-no-repeat bg-cover relative" data-alt="Bamboo shoot soup with pork hock" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB2i1iu03DmoSO3NvTT56te1KgzmUJTpD4iEcUNInk4OiQXpD13dz7f3ukkoWSJWNdr39M2KY6Yl6TyH7TtjQQY6bIqjo7UI87JGPzgp2IhjwjOy85uGDxPkGgYgE1Zz_QHT_GJHXOIa51fe-gCK_ZHrbPUJ5bdyEx1gXG13Yoc71pFXOHBE3U5MD9mo81ldX71vk-Wtggl6vTKtEsMWn6zGIE6psRTHLR2MT64lOfzz7nVsrUknEWmVnDrQR1VeTiD7KCC4DrHkK4q");'>
+<div class="absolute top-2 right-2">
+<button class="size-8 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary/70 mb-1 block">Món canh</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Canh măng</h3>
+</div>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-snug">Canh măng khô hầm với móng giò béo ngậy, thanh mát.</p>
+<button class="mt-1 px-3 py-1.5 bg-primary/10 text-primary text-xs font-bold rounded-full w-fit hover:bg-primary/20 transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">inventory_2</span>
+<span>Nguyên liệu</span>
+</button></div>
+</div>
+<!-- Card 5: Dưa hành -->
+<div class="flex flex-col gap-0 overflow-hidden rounded-xl bg-white dark:bg-slate-800 shadow-sm border border-primary/5">
+<div class="w-full aspect-[16/9] bg-center bg-no-repeat bg-cover relative" data-alt="Pickled onions in a small bowl" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC8xvUN9m86rVzQvJ1Sexzi2LJQQg9ktLA1ZM9B_xitbqcQ9jbuyq9AmCVccNAhPXcs2uJbY5IGYfj4PJKUl69vDhYICj--yGzOVDSg0Zx31ZZbCOaxPW4MHBfEEbE82kqXruPmxATgzvgDPW53i0P-QwvAn6rVxL_MPhexmQWmrU4oR2FsIZ10adP9OXY2MuSneGnnNIdSeiaR2tZRFufjrbt_8EMJ1mD5N8B2O8Ao-lpVyerTdcRtj2-3ghBumzS6xA6rhmQrHRHW");'>
+<div class="absolute top-2 right-2">
+<button class="size-8 rounded-full bg-white/80 dark:bg-slate-900/80 backdrop-blur-sm flex items-center justify-center text-slate-400">
+<span class="material-symbols-outlined text-[20px]">favorite</span>
+</button>
+</div>
+</div>
+<div class="p-4 flex flex-col gap-2">
+<div class="flex justify-between items-start">
+<div>
+<span class="text-[10px] font-bold uppercase tracking-wider text-primary/70 mb-1 block">Khai vị</span>
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight">Dưa hành</h3>
+</div>
+</div>
+<p class="text-slate-600 dark:text-slate-400 text-sm leading-snug">Hành củ muối chua ngọt giúp giải ngán cho các món ăn ngày Tết.</p>
+<button class="mt-1 px-3 py-1.5 bg-primary/10 text-primary text-xs font-bold rounded-full w-fit hover:bg-primary/20 transition-colors flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">inventory_2</span>
+<span>Nguyên liệu</span>
+</button></div>
+</div>
+<!-- Spacer for bottom elements -->
+<div class="h-20"></div>
+</main>
+<!-- Floating Action Button -->
+<button class="fixed bottom-24 right-6 size-14 bg-primary text-white rounded-full shadow-lg flex items-center justify-center z-30 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">add</span>
+<span class="absolute right-full mr-3 bg-slate-900 text-white text-xs px-2 py-1 rounded whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity">Thêm món</span>
+</button>
+<!-- Bottom Navigation Bar -->
+<nav class="sticky bottom-0 z-40 w-full bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 px-4 pb-6 pt-2">
+<div class="flex justify-between items-center max-w-md mx-auto">
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<p class="text-[10px] font-medium leading-none">Trang chủ</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-[1]">restaurant_menu</span>
+<p class="text-[10px] font-bold leading-none">Thực đơn</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<p class="text-[10px] font-medium leading-none">Nguyên liệu</p>
+</a>
+<a class="flex flex-1 flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">favorite</span>
+<p class="text-[10px] font-medium leading-none">Yêu thích</p>
+</a>
+</div>
+</nav>
+</div>
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</body></html>

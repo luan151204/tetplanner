@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec5b13",
+                        "background-light": "#FFF8F2",
+                        "background-dark": "#221610",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1.25rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .fill-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<div class="relative flex min-h-screen w-full flex-col max-w-md mx-auto shadow-2xl bg-background-light dark:bg-background-dark pb-24">
+<!-- Header -->
+<div class="sticky top-0 z-10 flex items-center bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md p-4 justify-between border-b border-primary/10">
+<div class="text-primary flex size-10 items-center justify-center rounded-full bg-primary/10">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<h1 class="text-slate-900 dark:text-slate-100 text-lg font-bold leading-tight flex-1 text-center font-display">Thực đơn 3 ngày</h1>
+<div class="size-10"></div>
+</div>
+<!-- Content Area -->
+<main class="flex flex-col gap-6 p-4">
+<!-- Ngày 1 Section -->
+<section class="flex flex-col gap-4">
+<h2 class="text-primary text-2xl font-bold tracking-tight px-1">Ngày 1</h2>
+<button class="flex w-full cursor-pointer items-center justify-center rounded-2xl h-14 bg-primary text-white gap-2 text-base font-bold shadow-lg shadow-primary/20 hover:bg-primary/90 active:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined">add_circle</span>
+<span>Thêm món</span>
+</button>
+<!-- Dish Card 1 -->
+<div class="flex flex-col gap-3 rounded-2xl bg-white dark:bg-slate-800 p-3 shadow-sm border border-primary/5">
+<div class="relative w-full aspect-[16/9] rounded-xl overflow-hidden bg-slate-100">
+<img alt="Bánh chưng truyền thống" class="w-full h-full object-cover" data-alt="Traditional Vietnamese sticky rice cake Banh Chung" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCjvURb703DDam9dNkaazsU9aIFgGQKj0rZo3tehdQ-IwnkWIND1h-53K9M-cis5UA83aMlK_ble-c5rlEYp3sXTG3Gbr4GXjFFiU9pZ2Oyy1nBlPcrWJaLbIjZ_N_7rtlQwaz4AJ6w-ANrYg8BqZOlXxAKu-UB7Psv2jM4l2OrfroUYN1PMVJZYleglOc2_RWwPdGB6XCrtTBUdDXML0XXBaJ_7OJNuF7qiEfY5X7No_p0iuLMcJbf8dFdDQ6iiLvYumDRqI1x-6b"/>
+<button class="absolute top-3 right-3 size-10 rounded-full bg-white/90 dark:bg-slate-900/90 flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined fill-icon">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between px-1">
+<div class="flex flex-col">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">Bánh chưng</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Món ăn truyền thống</p>
+</div>
+<button class="flex items-center justify-center rounded-xl h-10 px-4 bg-primary text-white gap-2 text-sm font-semibold shadow-md shadow-primary/10">
+<span class="material-symbols-outlined text-[18px]">restaurant_menu</span>
+<span>Nguyên liệu</span>
+</button>
+</div>
+</div>
+<!-- Dish Card 2 -->
+<div class="flex flex-col gap-3 rounded-2xl bg-white dark:bg-slate-800 p-3 shadow-sm border border-primary/5">
+<div class="relative w-full aspect-[16/9] rounded-xl overflow-hidden bg-slate-100">
+<img alt="Thịt kho tàu ngon" class="w-full h-full object-cover" data-alt="Vietnamese braised pork with eggs Thit Kho Tau" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVa69LV7pvYRRPFvhOqcQelnBDRJRYVWB6Y7FXbqC5_Em_5R2u4mqRzXYafI3xicR8MmzixRzJ8ng7XtjEgT1ZWDksv831pTHMXDDI9WWL8gpYR9nAMU1bIAL9bWBgWPZrKH6bQWKIjsuih_soFGngG0HK2buvAlPDpt9eLDIdztGSxXZSEIz7daJT6n6pdrNvnjDV_F8eED1rItl1ndTTUhh8VXndJ8PbQzmnOlOOI8-7vFeKVk3RpikYXtCBfokw2aBeQ2bE6YVx"/>
+<button class="absolute top-3 right-3 size-10 rounded-full bg-white/90 dark:bg-slate-900/90 flex items-center justify-center text-slate-400 shadow-sm">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="flex items-center justify-between px-1">
+<div class="flex flex-col">
+<h3 class="text-slate-900 dark:text-slate-100 text-lg font-bold">Thịt kho tàu</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm">Hương vị ngày Tết</p>
+</div>
+<button class="flex items-center justify-center rounded-xl h-10 px-4 bg-primary text-white gap-2 text-sm font-semibold shadow-md shadow-primary/10">
+<span class="material-symbols-outlined text-[18px]">restaurant_menu</span>
+<span>Nguyên liệu</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Ngày 2 Section Placeholder -->
+<section class="flex flex-col gap-4 opacity-80">
+<h2 class="text-primary text-2xl font-bold tracking-tight px-1">Ngày 2</h2>
+<button class="flex w-full cursor-pointer items-center justify-center rounded-2xl h-14 bg-primary/20 text-primary gap-2 text-base font-bold border-2 border-dashed border-primary/30">
+<span class="material-symbols-outlined">add</span>
+<span>Thêm món</span>
+</button>
+</section>
+<!-- Ngày 3 Section Placeholder -->
+<section class="flex flex-col gap-4 opacity-80">
+<h2 class="text-primary text-2xl font-bold tracking-tight px-1">Ngày 3</h2>
+<button class="flex w-full cursor-pointer items-center justify-center rounded-2xl h-14 bg-primary/20 text-primary gap-2 text-base font-bold border-2 border-dashed border-primary/30">
+<span class="material-symbols-outlined">add</span>
+<span>Thêm món</span>
+</button>
+</section>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 max-w-md mx-auto z-20">
+<div class="flex gap-2 border-t border-primary/10 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl px-4 pb-6 pt-3 shadow-lg">
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined fill-icon">home</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Trang chủ</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">restaurant</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Danh sách món</p>
+</a>
+<a class="flex flex-1 flex-col items-center justify-center gap-1 text-slate-400 dark:text-slate-500" href="#">
+<span class="material-symbols-outlined">cooking</span>
+<p class="text-[10px] font-bold uppercase tracking-wider">Nhà làm</p>
+</a>
+</div>
+</nav>
+</div>
+</body></html>

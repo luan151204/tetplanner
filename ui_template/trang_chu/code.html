@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+
+<html class="light" lang="vi"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec5b13",
+                        "background-light": "#FFF8F2",
+                        "background-dark": "#221610",
+                        "tet-red": "#D32F2F",
+                        "tet-gold": "#FFD700",
+                    },
+                    fontFamily: {
+                        "display": ["Public Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1.25rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .tet-gradient {
+            background: linear-gradient(135deg, #ec5b13 0%, #D32F2F 100%);
+        }
+        .blossom-bg {
+            background-image: radial-gradient(circle at 10% 10%, rgba(236, 91, 19, 0.05) 0%, transparent 20%),
+                              radial-gradient(circle at 90% 30%, rgba(236, 91, 19, 0.05) 0%, transparent 20%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 min-h-screen flex flex-col blossom-bg">
+<!-- Header -->
+<header class="pt-8 pb-4 px-6 flex flex-col items-center justify-center relative">
+<div class="absolute top-4 right-4 opacity-20">
+<span class="material-symbols-outlined text-primary text-5xl">settings</span>
+</div>
+<div class="absolute top-6 left-6 opacity-20">
+<span class="material-symbols-outlined text-primary text-4xl">filter_vintage</span>
+</div>
+<h1 class="text-2xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Trang chủ</h1>
+<p class="text-sm text-primary font-medium mt-1">Chúc Mừng Năm Mới 2024</p>
+</header>
+<!-- Hero Section / Banner -->
+<div class="px-6 mb-8">
+<div class="w-full h-40 tet-gradient rounded-2xl shadow-lg p-6 flex items-center justify-between relative overflow-hidden">
+<div class="z-10">
+<h2 class="text-white text-xl font-bold leading-tight">Lên kế hoạch<br/>mâm cỗ Tết</h2>
+<button class="mt-3 bg-white text-primary px-4 py-1.5 rounded-full text-xs font-bold shadow-sm">Bắt đầu ngay</button>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-20 rotate-12">
+<span class="material-symbols-outlined text-white text-[120px]">celebration</span>
+</div>
+</div>
+</div>
+<!-- Main Grid Content -->
+<main class="flex-1 px-6 pb-24">
+<div class="grid grid-cols-2 gap-4">
+<!-- Card 1 -->
+<div class="tet-gradient rounded-2xl p-5 shadow-md flex flex-col items-center justify-center text-center aspect-square transition-transform active:scale-95">
+<div class="bg-white/20 p-3 rounded-full mb-3">
+<span class="material-symbols-outlined text-tet-gold text-3xl">calendar_view_day</span>
+</div>
+<p class="text-white font-bold text-sm leading-snug">Tạo thực đơn<br/>3 ngày</p>
+</div>
+<!-- Card 2 -->
+<div class="tet-gradient rounded-2xl p-5 shadow-md flex flex-col items-center justify-center text-center aspect-square transition-transform active:scale-95">
+<div class="bg-white/20 p-3 rounded-full mb-3">
+<span class="material-symbols-outlined text-tet-gold text-3xl">date_range</span>
+</div>
+<p class="text-white font-bold text-sm leading-snug">Tạo thực đơn<br/>7 ngày</p>
+</div>
+<!-- Card 3 -->
+<div class="tet-gradient rounded-2xl p-5 shadow-md flex flex-col items-center justify-center text-center aspect-square transition-transform active:scale-95">
+<div class="bg-white/20 p-3 rounded-full mb-3">
+<span class="material-symbols-outlined text-tet-gold text-3xl">restaurant_menu</span>
+</div>
+<p class="text-white font-bold text-sm leading-snug">Danh sách<br/>món</p>
+</div>
+<!-- Card 4 -->
+<div class="tet-gradient rounded-2xl p-5 shadow-md flex flex-col items-center justify-center text-center aspect-square transition-transform active:scale-95">
+<div class="bg-white/20 p-3 rounded-full mb-3">
+<span class="material-symbols-outlined text-tet-gold text-3xl">favorite</span>
+</div>
+<p class="text-white font-bold text-sm leading-snug">Nhà mình<br/>hay làm</p>
+</div>
+</div>
+<!-- Decorative Element -->
+<div class="mt-8 flex justify-center gap-8 opacity-40">
+<span class="material-symbols-outlined text-primary text-2xl">eco</span>
+<span class="material-symbols-outlined text-primary text-2xl">notifications</span>
+<span class="material-symbols-outlined text-primary text-2xl">eco</span>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 right-0 bg-white dark:bg-slate-900 border-t border-primary/10 px-6 pb-6 pt-3 flex justify-between items-center z-50 shadow-[0_-4px_20px_rgba(0,0,0,0.05)]">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined font-variation-fill text-[28px]">home</span>
+<span class="text-[10px] font-bold">Trang chủ</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[28px]">lunch_dining</span>
+<span class="text-[10px] font-medium">Danh sách món</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400 dark:text-slate-500 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[28px]">favorite</span>
+<span class="text-[10px] font-medium">Yêu thích</span>
+</a>
+</nav>
+</body></html>
